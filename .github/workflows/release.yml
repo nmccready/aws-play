@@ -7,6 +7,7 @@ on:
       - '.devcontainer/**'
       - '.github/workflows/**'
     tags-ignore: ['**']
+  workflow_dispatch:
 
 # Merges that land seconds apart queue here instead of racing to push.
 concurrency:
