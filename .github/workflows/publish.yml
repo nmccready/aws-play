@@ -15,10 +15,10 @@ jobs:
       id-token: write  # Required for OIDC
     steps:
       - uses: actions/checkout@v4
-      - name: Set Go version from .prototools
+      - name: Set Go version from mise.toml
         id: set_go_version
         run: |
-          GO_VERSION=$(grep '^go' .prototools | grep -o '".*"' | tr -d '"')
+          GO_VERSION=$(grep -E '^go[[:space:]]*=' mise.toml | grep -o '"[^"]*"' | tr -d '"')
           echo "GO_VERSION=$GO_VERSION" >> $GITHUB_ENV      
       - name: go
         uses: actions/setup-go@v4

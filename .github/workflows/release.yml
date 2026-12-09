@@ -22,7 +22,7 @@ jobs:
     uses: brickhouse-tech/.github/.github/workflows/release.yml@main
     with:
       node-version-file: .nvmrc
-      go-from-prototools: true
+      go-from-mise: true
       release-latest: true
     # `secrets: inherit` does not cross from a personal account to an org workflow.
     secrets:
