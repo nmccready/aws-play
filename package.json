@@ -45,6 +45,6 @@
     "commit-and-tag-version": "13",
     "eslint": "10.17.0",
     "globals": "^17.3.0",
-    "sort-package-json": "4.1"
+    "sort-package-json": "4.2"
   }
 }
