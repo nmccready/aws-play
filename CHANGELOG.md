@@ -2,6 +2,8 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [0.1.114](https://github.com/nmccready/aws-play/compare/v0.1.113...v0.1.114) (2026-12-29)
+
 ## [0.1.113](https://github.com/nmccready/aws-play/compare/v0.1.112...v0.1.113) (2026-12-29)
 
 ## [0.1.112](https://github.com/nmccready/aws-play/compare/v0.1.111...v0.1.112) (2026-12-27)
